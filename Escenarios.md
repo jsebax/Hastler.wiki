@@ -4,11 +4,11 @@
 
 **Descripción:**  Cuando un usuario vaya a ingresar a la aplicación, pueda ingresar usando sus redes sociales, con un tiempo de respuesta máximo de 10 segundos.
 
-**Afecta:**  Desempeño, Autenticidad,  Confidencialidad
+**Afecta:**  Desempeño, Autenticidad,  Confidencialidad.
 
 ###Validación del Escenario
 
-**Origen del Estimulo:**  Usuario
+**Origen del Estimulo:**  Usuario.
 
 **Estimulo:**  El usuario se conecta a la aplicación con Facebook o Google.
 
@@ -24,11 +24,11 @@
 
 **Descripción:**  Cuando el usuario haga una búsqueda, el sistema le mostrará la lista de servicios relacionados con la búsqueda, con un tiempo de respuesta máximo de 20 segundos.
 
-**Afecta:**  Desempeño
+**Afecta:**  Desempeño.
 
 ##Validación del Escenario
 
-**Origen del Estimulo:**  Usuario
+**Origen del Estimulo:**  Usuario.
 
 **Estimulo:**  El usuario busca en la aplicación un servicio ofrecido por otro usuario. 
 
@@ -44,7 +44,7 @@
 
 **Descripción:**  Cuando un usuario realiza la búsqueda de un servicio en condiciones normales, el sistema debe mostrarle las opciones o servicios más óptimos para él, basándose en su ubicación actual. (con un  tiempo máximo de 30 segundos)
 
-**Afecta:**  Desempeño
+**Afecta:**  Desempeño.
 
 ##Validación del Escenario
 
@@ -84,7 +84,7 @@
 
 **Descripción:**  Cuando un usuario agregue un servicio en condiciones normales, el cambio debe verse reflejado en la base de datos en el momento que el usuario se conecte a internet, con un tiempo de respuesta de 10 segundos.
 
-**Afecta:**  Desempeño
+**Afecta:**  Desempeño.
 
 ##Validación del Escenario
 
@@ -164,7 +164,7 @@
 
 **Descripción:**  Cuando un usuario haga una búsqueda de algún servicio, el sistema debe mostrar los servicios vigentes, con un tiempo de respuesta de máximo 20 segundos.
 
-**Afecta:**  Desempeño
+**Afecta:**  Desempeño.
 
 ##Validación del Escenario
 
