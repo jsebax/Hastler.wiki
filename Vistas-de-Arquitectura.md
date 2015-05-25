@@ -32,4 +32,4 @@
 ### Justificación
 
 
-##Escenarios
+[Escenarios](https://github.com/jsebax/Hastler/wiki/Escenarios)
