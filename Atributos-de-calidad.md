@@ -1,4 +1,4 @@
-# Atributos de calidad
+# Atributos de Calidad
 
 ## Atributos de Calidad Más Relevantes
 
