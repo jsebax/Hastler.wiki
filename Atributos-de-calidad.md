@@ -8,10 +8,10 @@
 
 - **Desempeño:** Tener tiempos de respuesta aceptables de las peticiones de los usuarios, para garantizar una buena experiencia de usuario.
 
+## Otros Atributos de Calidad
+
 - **Confidencialidad:**
 
 - **Usabilidad:**
 
 - **Disponibilidad:**
-
-## Otros Atributos de Calidad
