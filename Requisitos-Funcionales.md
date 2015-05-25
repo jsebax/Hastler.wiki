@@ -8,3 +8,14 @@
 
 ##Otros requisitos funcionales
 
+ - **Publicar servicios**
+ - **Registar Usuario**
+ - **Iniciar sesión**
+ - **Modificar servicios**
+ - **Eliminar servicios**
+ - **Búsqueda categorizada**
+ - **Visualizar servicios adquiridos**
+ - **Visualizar usuarios suscritos** 
+ - **Adquirir un servicio**
+ - **Agregar comentarios**
+ - **Calificar servicios**
