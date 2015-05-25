@@ -48,11 +48,16 @@
 
 ##Validación del Escenario
 
-**Origen del Estimulo:**  Usuario
+**Origen del Estimulo:**  Usuario.
+
 **Estimulo:**  El usuario busca en la aplicación un servicio ofrecido por otro usuario. 
+
 **Entorno:**  Condiciones normales.
+
 **Artefacto:**  Sistema de búsqueda en la base de datos de los servicios basándose en la ubicación actual.
+
 **Respuesta:**  Lista de servicios relacionados con la búsqueda realizada.
+
 **Medida de la Respuesta:**  30 segundos máximos.
 
 ##Escenario #04 (Identificación interna del escenario)
