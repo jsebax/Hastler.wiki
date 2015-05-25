@@ -4,22 +4,16 @@ ATRIBUTOS DE CALIDAD
 ##Escenario #01 (Identificación interna del escenario)
 
 **Descripción:**  Cuando un usuario vaya a ingresar a la aplicación, pueda ingresar usando sus redes sociales, con un tiempo de respuesta máximo de 10 segundos.
-
 **Afecta:**  Desempeño, Autenticidad,  Confidencialidad
 
 ###Validación del Escenario
 
 **Origen del Estimulo:**  Usuario
-
-**Estimulo:**  El usuario se conecta a la aplicación con Facebook o Google. 
-
+**Estimulo:**  El usuario se conecta a la aplicación con Facebook o Google.
 **Entorno:**  Condiciones normales.
-
 **Artefacto:**  Sistema de conexión de la aplicación con Facebook o Google.
-
 **Respuesta:**  Acceso a las funcionalidades de la aplicación.
-
-Medida de la Respuesta:  Máximo 10 segundos.
+**Medida de la Respuesta:**  Máximo 10 segundos.
 
 Escenario #02 (Identificación interna del escenario)
 Descripción: Cuando el usuario haga una búsqueda, el sistema le mostrará la lista de servicios relacionados con la búsqueda, con un tiempo de respuesta máximo de 20 segundos.
