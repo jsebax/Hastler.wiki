@@ -15,3 +15,12 @@ Es una estructura conceptual y tecnológica de soporte definido, normalmente con
 
 **Spring**
 Es un framework para el desarrollo de aplicaciones y contenedor de inversión de control, de código abierto para la plataforma Java.
+
+**Back-End**
+Es la parte que procesa la entrada desde el front-end.
+
+**Front-End**
+Es la parte del software que interactúa con el o los usuarios.
+
+
+
