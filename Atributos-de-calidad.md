@@ -3,21 +3,21 @@ ATRIBUTOS DE CALIDAD
 
 ##Escenario #01 (Identificación interna del escenario)
 
-Descripción: Cuando un usuario vaya a ingresar a la aplicación, pueda ingresar usando sus redes sociales, con un tiempo de respuesta máximo de 10 segundos.
+**Descripción:**  Cuando un usuario vaya a ingresar a la aplicación, pueda ingresar usando sus redes sociales, con un tiempo de respuesta máximo de 10 segundos.
 
-Afecta:	Desempeño, Autenticidad,  Confidencialidad
+**Afecta:**  Desempeño, Autenticidad,  Confidencialidad
 
 ###Validación del Escenario
 
-Origen del Estimulo:  Usuario
+**Origen del Estimulo:**  Usuario
 
-Estimulo:  El usuario se conecta a la aplicación con Facebook o Google. 
+**Estimulo:**  El usuario se conecta a la aplicación con Facebook o Google. 
 
-Entorno:  Condiciones normales.
+**Entorno:**  Condiciones normales.
 
-Artefacto:  Sistema de conexión de la aplicación con Facebook o Google.
+**Artefacto:**  Sistema de conexión de la aplicación con Facebook o Google.
 
-Respuesta:  Acceso a las funcionalidades de la aplicación.
+**Respuesta:**  Acceso a las funcionalidades de la aplicación.
 
 Medida de la Respuesta:  Máximo 10 segundos.
 
@@ -143,4 +143,3 @@ REQUISITOS FUNCIONALES MÁS RELEVANTES
 
 -	Agregar servicios: Permite a los usuarios agregar un nuevo servicio a brindar que estará disponible en la aplicación.
 -	Búsqueda de servicios: Permite a los usuarios encontrar los servicios que requieran haciendo uso de la geo localización para filtrar los resultados.
-
