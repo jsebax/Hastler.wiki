@@ -2,6 +2,9 @@
 
 ## Vista Lógica
 
+### Diagrama
+
+
 ### Explicación
 
 
