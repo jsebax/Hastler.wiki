@@ -1,6 +1,6 @@
 # Decisiones de Arquitectura
 
-##Decisiones escalabilidad
+##Decisiones Escalabilidad
 
  - a
 
