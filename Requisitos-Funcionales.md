@@ -8,6 +8,7 @@
 ##Otros requisitos funcionales
 
  - **Registar usuario**
+ - **Crear perfil**
  - **Iniciar sesión**
  - **Modificar servicios**
  - **Eliminar servicios**
