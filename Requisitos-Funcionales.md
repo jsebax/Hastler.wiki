@@ -1,6 +1,5 @@
 #Requisitos Funcionales
 
-
 ##Requisitos funcionales mas relevantes 
 
  - **Agregar servicios:** Permite a los usuarios agregar un nuevo servicio a brindar que estará disponible en la aplicación.
