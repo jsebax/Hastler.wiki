@@ -4,5 +4,7 @@ Welcome to the Hastler wiki!![](https://github.com/jsebax/Hastler/blob/master/pl
 
 [Modelo De Factores](https://github.com/jsebax/Hastler/wiki/Modelo-De-Factores)
 
+[Glosario De Terminos](https://github.com/jsebax/Hastler/wiki/Glosario-De-Terminos)
+
 
 
