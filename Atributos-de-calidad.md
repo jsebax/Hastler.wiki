@@ -10,8 +10,8 @@
 
 ## Otros Atributos de Calidad
 
-- **Confidencialidad:**
+- **Confidencialidad**
 
-- **Usabilidad:**
+- **Usabilidad**
 
-- **Disponibilidad:**
+- **Disponibilidad**
