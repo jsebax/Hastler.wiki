@@ -6,3 +6,12 @@ términos y métodos es importante para una implementación efectiva de referenc
 
 **AWS:**
 Amazon Web Service.
+
+**MongoDB**
+Es un sistema de base de datos NoSQL orientado a documentos, desarrollado bajo el concepto de código abierto.
+
+**Framework**
+Es una estructura conceptual y tecnológica de soporte definido, normalmente con artefactos o módulos de software concretos, que puede servir de base para la organización y desarrollo de software.
+
+**Spring**
+Es un framework para el desarrollo de aplicaciones y contenedor de inversión de control, de código abierto para la plataforma Java.
