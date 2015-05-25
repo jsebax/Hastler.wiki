@@ -1,6 +1,6 @@
 # Atributos de calidad
 
-##Atributos de Calidad Más Relevantes
+## Atributos de Calidad Más Relevantes
 
 - **Escalabilidad:** Lograr que el sistema soporte una cantidad grande de usuarios solicitando un servicio, por ejemplo haciendo una búsqueda.
 
@@ -8,4 +8,4 @@
 
 - **Desempeño:** Tener tiempos de respuesta aceptables de las peticiones de los usuarios, para garantizar una buena experiencia de usuario.
 
-##Atributos de Calidad Más Relevantes
+## Otros Atributos de Calidad
