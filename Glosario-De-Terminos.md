@@ -22,5 +22,13 @@ Es la parte que procesa la entrada desde el front-end.
 **Front-End**
 Es la parte del software que interactúa con el o los usuarios.
 
+**NoSQL**
+Es una amplia clase de sistemas de gestión de bases de datos que difieren del modelo clásico del sistema de gestión de bases de datos relacionales (RDBMS) en aspectos importantes, el más destacado es que no usan SQL como el principal lenguaje de consultas.
+
+**BSON**
+Es un formato de intercambio de datos usado principalmente para su almacenamiento y transferencia en la base de datos MongoDB. Es una representación binaria de estructuras de datos y mapas. 
+
+
+
 
 
