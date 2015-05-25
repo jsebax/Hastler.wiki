@@ -8,8 +8,7 @@
 
 ##Otros requisitos funcionales
 
- - **Publicar servicios**
- - **Registar Usuario**
+ - **Registar usuario**
  - **Iniciar sesión**
  - **Modificar servicios**
  - **Eliminar servicios**
