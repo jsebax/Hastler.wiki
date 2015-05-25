@@ -25,3 +25,13 @@
 ##Decisiones Disponibilidad
 
  - a
+
+
+●	http://www.javahispano.org/portada/2013/5/7/interesante-y-detallada-comparativa-de-rendimiento-de-framew.html
+●	http://en.wikipedia.org/wiki/Comparison_of_web_application_frameworks
+●	http://zeroturnaround.com/rebellabs/the-curious-coders-java-web-frameworks-comparison-spring-mvc-grails-vaadin-gwt-wicket-play-struts-and-jsf/2/
+●	http://www.netmarketshare.com/operating-system-market-share.aspx?qprid=8&qpcustomd=1&qpct=6&qptimeframe=Y
+●	http://www.netmarketshare.com/operating-system-market-share.aspx?qprid=9&qpcustomb=1
+●	http://www.suratica.es/aplicaciones-moviles-nativas-vs-web-apps/
+●	https://geekytheory.com/es-el-momento-de-saltar-a-android-studio/
+●	http://www.carlosrobles.com/blog/2014/02/eclipse-o-android-studio/
