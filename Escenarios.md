@@ -8,21 +8,23 @@
 
 ###Validación del Escenario
 
--**Origen del Estimulo:**  Usuario
+**Origen del Estimulo:**  Usuario
 
--**Estimulo:**  El usuario se conecta a la aplicación con Facebook o Google.
+**Estimulo:**  El usuario se conecta a la aplicación con Facebook o Google.
 
--**Entorno:**  Condiciones normales.
+**Entorno:**  Condiciones normales.
 
--**Artefacto:**  Sistema de conexión de la aplicación con Facebook o Google.
+**Artefacto:**  Sistema de conexión de la aplicación con Facebook o Google.
 
--**Respuesta:**  Acceso a las funcionalidades de la aplicación.
+**Respuesta:**  Acceso a las funcionalidades de la aplicación.
 
--**Medida de la Respuesta:**  Máximo 10 segundos.
+**Medida de la Respuesta:**  Máximo 10 segundos.
 
 Escenario #02 (Identificación interna del escenario)
-Descripción: Cuando el usuario haga una búsqueda, el sistema le mostrará la lista de servicios relacionados con la búsqueda, con un tiempo de respuesta máximo de 20 segundos.
-Afecta:	Desempeño
+
+**Descripción:**  Cuando el usuario haga una búsqueda, el sistema le mostrará la lista de servicios relacionados con la búsqueda, con un tiempo de respuesta máximo de 20 segundos.
+**Afecta:**  Desempeño
+
 Validación del Escenario
 Origen del Estimulo	Usuario
 Estimulo	El usuario busca en la aplicación un servicio ofrecido por otro usuario. 
