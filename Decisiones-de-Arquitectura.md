@@ -18,7 +18,7 @@
 
 ##Decisiones Confidencialidad
 
- - a
+ - Se opta por mostrar a todos los usuario pocos datos de las personas con las que interactuan, para así mantener al mínimo la cantidad de información que las personas conocen de los demás dentro de la aplicación
 
 ##Decisiones Usabilidad
 
