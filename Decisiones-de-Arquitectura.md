@@ -4,7 +4,7 @@
 
  - Se opto por un servidor Amazon para hacer el despliegue del server y de la base de datos data la gran escalabilidad que este nos da por un costo muy bajo. Además de que se puede añadir mayor capacidad a la maquina por un bajo costo gracias a La filosofía de precios de AWS.
 
-- Se opta por utilizar una base de datos MongoDB que ayuda en la compresión de objetos al guardarlos como archivos bson, lo que ayuda a que se pueda guardar más información en un menor espacio. D
+- Se opta por utilizar una base de datos MongoDB que ayuda en la compresión de objetos al guardarlos como archivos bson, lo que ayuda a que se pueda guardar más información en un menor espacio.
 
 ##Decisiones Autenticidad
 
