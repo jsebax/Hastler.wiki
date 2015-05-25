@@ -24,6 +24,7 @@
 
 - Se opta por el desarrollo híbrido para cubrir la demanda en android y en aplicaciones web,dado que Android es el sistema operativo para móviles más usado según las estadísticas de NetMarketShare.
 - Se opta por utilizar un doble login (propio y facebook) para la facilidad de que el usuario se conecte con redes sociales y agilizar el proceso de registro y el de login. 
+-Se utiliza ionic como framework para el mvc.
 
 ##Decisiones Disponibilidad
 
