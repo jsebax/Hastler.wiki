@@ -1,5 +1,18 @@
 # Vistas de Arquitectura
 
+## Vista General del Sistema
+
+### Diagrama
+
+**Diagrama de Entradas y Salidas del Sistema**
+
+
+### Explicación
+
+
+### Justificación
+
+
 ## Vista Lógica
 
 ### Diagrama
