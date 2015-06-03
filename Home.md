@@ -4,29 +4,28 @@ Hastler wiki!
 
 ![](https://github.com/jsebax/Hastler/blob/master/platforms/android/ant-build/res/drawable-xhdpi/icon.png)
 
-##Contexto Del Sistema
+#Contexto Del Sistema
 
 
 ##Definición Del Problema
 
-#Enunciado
+###Enunciado
 
-#Atributos(Escenarios (Todos)
+###Atributos(Escenarios (Todos)
 
-#Requerimientos Funcionales Arquitectonicamente Significativos (2)-->justificar porque son significativos
+###Requerimientos Funcionales Arquitectonicamente Significativos (2)-->justificar porque son significativos
 
 ##Contexto Del Sistema
 
-#Patrón General
+###Patrón General
 
-#Tipo Aplicación (diagrama de entradas y salidas del sistema)
+###Tipo Aplicación (diagrama de entradas y salidas del sistema)
 
 ##Decisiones Concretas 
 
-#Patrón
+###Patrón
     
-
-#Decisiones De Arquitectura (minimo 1 por escenario)
+###Decisiones De Arquitectura (minimo 1 por escenario)
 
 -Descripción
 
@@ -34,15 +33,15 @@ Hastler wiki!
 
 ##Vistas
 
-#4+1
+##4+1
 
-#Vista Lógica (Modelo de componentes lógicos)
+###Vista Lógica (Modelo de componentes lógicos)
 
-#Vista General del sistema
+###Vista General del sistema
 
 ##Vistas De Interacción 
 
-#Diagrama de Secuencias(2)--->Cada uno explicado
+###Diagrama de Secuencias(2)--->Cada uno explicado
 
 -Vista general del sistema (happy pad)
 
@@ -50,7 +49,7 @@ Hastler wiki!
 
 ##Vista De Implementación o Desarrollo
 
-#Componentes Físicos
+###Componentes Físicos
 
 -Componentes Físicos (archivos, Como quedala estructura de archivos)
 
