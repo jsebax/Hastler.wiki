@@ -6,6 +6,8 @@
 
 **Diagrama de Entradas y Salidas del Sistema**
 
+![]
+
 
 ### Explicación
 
@@ -25,6 +27,12 @@
 **Diagrama Clases Server**
 
 ![](https://github.com/jsebax/Hastler/blob/master/diagramas/DiagramaClasesServer.png)
+
+
+**Modelo de Componentes Lógicos**
+
+![]
+
 
 ### Explicación
 
@@ -51,6 +59,18 @@
 
 
 ## Vista Proceso
+
+### Diagramas
+
+**Diagrama de Secuencia General**
+
+![]
+
+
+**Diagrama de Secuencia de Agregar Servicio**
+
+![]
+
 
 ### Explicación
 
