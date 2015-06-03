@@ -69,7 +69,7 @@
 
 **Diagrama de Secuencia de Agregar Servicio**
 
-![](https://docs.google.com/file/d/0B4FTpxCUi2WnMDFhRlgxQkw5NE0/edit?usp=drive_web)
+![](https://lh4.googleusercontent.com/Ci32nlMnL_IJiG4yQuA_MmKUS2zywQP7YnvjLJxH8wjKtttMZCIHJsSGPxLVNS2vWAxxnhaifviAd2A=w1886-h825)
 
 
 ### Explicación
