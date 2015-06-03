@@ -8,11 +8,7 @@
 
 ![](https://lh6.googleusercontent.com/vh9svo1fu2od4Sm08SfWylJRfgUsHFGHCooHPImCUvr6T8_NSDRaV4QygnQSKH8roVxuPPZVIX3Ls_E=w1886-h825)
 
-
-### Explicación
-
-
-### Justificación
+***Explicación***
 
 
 ## Vista Lógica
