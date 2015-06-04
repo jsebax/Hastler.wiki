@@ -8,6 +8,8 @@
 
 - Se opta por hacer uso de un balanceador de carga con un esquema de direccionamiento round-robin para varios servidores proporcionados por amazon, que se conectan a la misma base de datos.
 
+- Dada la posibilidad de expansión en un momento dado, se tiene en cuenta que la base de datos se puede migrar, para esto se opta por hacr uso de un modelo repository para la fácil migración a una base de datos diferente.
+
 ##Decisiones Autenticidad
 
  - Se toma el email como atributo clave al momento de autenticar. Dado esto se puede tomar los datos y la información de una persona y enlazarlos a un email único.
@@ -25,7 +27,9 @@
 ##Decisiones Usabilidad
 
 - Se opta por el desarrollo híbrido para cubrir la demanda en android y en aplicaciones web,dado que Android es el sistema operativo para móviles más usado según las estadísticas de NetMarketShare.
+
 - Se opta por utilizar un doble login (propio y facebook) para la facilidad de que el usuario se conecte con redes sociales y agilizar el proceso de registro y el de login. 
+
 -Se utiliza ionic como framework para el mvc.
 
 ##Decisiones Disponibilidad
