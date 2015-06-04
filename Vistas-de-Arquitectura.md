@@ -55,15 +55,17 @@ En la parte del servidor se tienen diferentes componentes, como lo son las entid
 **Diagrama paquetes APP**
 ![](https://github.com/jsebax/Hastler/blob/master/diagramas/DiagramaPaquetesApp.png)
 
+***Explicación***
+
+Se tiene un diagrama de paquetes de la aplicación, donde se puede ver que la aplicación se corre con un componente que depende de una configuración establecida, y está se enlaza a las diferentes vistas y controladores que a su vez inician los servicios.
+
 
 **Diagrama paquetes Server**
 ![](https://github.com/jsebax/Hastler/blob/master/diagramas/DiagramaPaquetesServer.png)
 
+***Explicación***
 
-### Explicación
-
-
-### Justificación
+Se tiene en la parte del servidorque la aplicación es arrancada en el paquete de hastler, que hace uso de los paquetes business entity y repositories para organizar la parte de la fachada. Business requiere de la información de entity, además de hacer uso de algunas excepciones con el paquete exception. Por otro lado La base de datos se configura con base en DataBaseConfig la cual hace uso de una implementación de los repositorios llamada DataBaseServices.
 
 
 ## Vista Proceso
@@ -74,16 +76,20 @@ En la parte del servidor se tienen diferentes componentes, como lo son las entid
 
 ![](https://lh5.googleusercontent.com/zT8NMsxVP4I8_5b3RtNwuR1_6MtdM0wg2ne56AKMo-ODivxKwECkA5WsPtBlwXDk9N0BobRapd1d9Ds=w1886-h825)
 
+***Explicación***
+
+En general un usuario entra a la aplciación con una información del usuario, la aplicación hace un GET al servidor con los datos email y password ingresados por el usuario, y dependiendo si el usuario escribio bien o mal su email y contraseña se dara permiso para ingresar a la app.
+
+Dentro de la app se pueden realizar diferentes acciones, entre ellas encontramos la busqueda, el agregar un servicio, el linkearse o hacer match con un servicio, el ver si perfil y el hacer logout o el cierre de sesión.
+
 
 **Diagrama de Secuencia de Agregar Servicio**
 
 ![](https://lh4.googleusercontent.com/Ci32nlMnL_IJiG4yQuA_MmKUS2zywQP7YnvjLJxH8wjKtttMZCIHJsSGPxLVNS2vWAxxnhaifviAd2A=w1886-h825)
 
+***Explicación***
 
-### Explicación
-
-
-### Justificación
+En específico se ve que al agregar un servicio el usuario agrega una información y envia la petición de agregar un servicio, la app como tal envia una petición al middleware de hacer un post del servicio con la información que ingresó el usuario, esta petición llega al servidor, donde se pide que el servicio sea guardado con los datos que se recibieron. El servidor hace un llamado a una implementación del repositorio de servicios, en este caso una implementación en MongoDB, y le pide que guarde en base de datos la información. Luego de esto el servidor revisa si lo que se guardo no allá quedado nulo y envia una respuesta a la aplicación dependiendo del caso. A su vez la aplicación revisa la respuesta del servidor y dependiendo de esta decide si mantar un mensaje de exito al usuario, o un mensaje de error.
 
 
 ## Vista Física
@@ -93,11 +99,9 @@ En la parte del servidor se tienen diferentes componentes, como lo son las entid
 **Diagrama Físico Sistema**
 ![](https://github.com/jsebax/Hastler/blob/master/diagramas/VistaFisica.png)
 
+***Explicación***
 
-### Explicación
-
-
-### Justificación
+Se tiene una aplciación híbrida que tendrá como objetivo principal ser desplegada como app android (.apk) y como servicio web, para este cometido se tiene un comprimido .war que se monta en un servidor tomcat que a su vez esta desplegado en un equipo Amazon del servicio AWS.
 
 
 ##[Escenarios](https://github.com/jsebax/Hastler/wiki/Escenarios)
