@@ -11,7 +11,7 @@
 
 ###Patrón General
 
-***Diagrama***
+**Diagrama**
 
 ![](https://lh5.googleusercontent.com/FjjOrSmoXIFb3YWJEIRaIaMnGxrMtmJf7-xvYNJ-Bz6SIZqJt50wOYu080_TEpHfPP7hmEhY=w1886-h849)
 
