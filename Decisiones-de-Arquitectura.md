@@ -6,6 +6,8 @@
 
 - Se opta por utilizar una base de datos MongoDB que ayuda en la compresión de objetos al guardarlos como archivos bson, lo que ayuda a que se pueda guardar más información en un menor espacio.
 
+- Se opta por hacer uso de un balanceador de carga con un esquema de direccionamiento round-robin para varios servidores proporcionados por amazon, que se conectan a la misma base de datos.
+
 ##Decisiones Autenticidad
 
  - Se toma el email como atributo clave al momento de autenticar. Dado esto se puede tomar los datos y la información de una persona y enlazarlos a un email único.
