@@ -54,3 +54,4 @@
 -	https://geekytheory.com/es-el-momento-de-saltar-a-android-studio/
 -	http://www.carlosrobles.com/blog/2014/02/eclipse-o-android-studio/
 -       http://www.ecured.cu/index.php/Arquitectura_de_tres_niveles
+-       http://geeks.ms/blogs/jkpelaez/archive/2009/05/29/arquitectura-basada-en-capas.aspx
