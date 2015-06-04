@@ -11,6 +11,11 @@
 
 ###Patrón General
 
+***Diagrama***
+
+![](https://lh5.googleusercontent.com/FjjOrSmoXIFb3YWJEIRaIaMnGxrMtmJf7-xvYNJ-Bz6SIZqJt50wOYu080_TEpHfPP7hmEhY=w1886-h849)
+
+
 ***Explicación***
 
 Se utiliza un modelo por capas, dividida en dos partes, una de la app y otra del server, donde se tienen capas de: 
