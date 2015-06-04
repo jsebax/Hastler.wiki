@@ -25,7 +25,7 @@ Se utiliza un modelo por capas, dividida en dos partes, una de la app y otra del
 * Controladores
 * Conexión (middleware)
 
-1. Server
+2. Server
 
 * Conexión (fachada)
 * Lógica de negocio
