@@ -11,49 +11,27 @@ Hastler wiki!
 
 ###Enunciado
 
-###Atributos(Escenarios (Todos)
 
-###Requerimientos Funcionales Arquitectonicamente Significativos (2)-->justificar porque son significativos
-
-##Contexto Del Sistema
 
 ###Patrón General
 
-###Tipo Aplicación (diagrama de entradas y salidas del sistema)
+***Explicación***
 
-##Decisiones Concretas 
+Se utiliza un modelo por capas, dividida en dos partes, una de la app y otra del server, donde se tienen capas de: 
 
-###Patrón
-    
-###Decisiones De Arquitectura (minimo 1 por escenario)
+-APP
+--lol
+-Server
+--nolol
+--silol
 
--Descripción
+###Tipo Aplicación 
 
--Justificación
+**Diagrama de Entradas y Salidas del Sistema**
 
-##Vistas
+![](https://lh6.googleusercontent.com/vh9svo1fu2od4Sm08SfWylJRfgUsHFGHCooHPImCUvr6T8_NSDRaV4QygnQSKH8roVxuPPZVIX3Ls_E=w1886-h825)
 
-##4+1
+***Explicación***
 
-###Vista Lógica (Modelo de componentes lógicos)
-
-###Vista General del sistema
-
-##Vistas De Interacción 
-
-###Diagrama de Secuencias(2)--->Cada uno explicado
-
--Vista general del sistema (happy pad)
-
--1 elemento relevante
-
-##Vista De Implementación o Desarrollo
-
-###Componentes Físicos
-
--Componentes Físicos (archivos, Como quedala estructura de archivos)
-
-
-
-
+Se tienen varias entradas que alimentan al sistema, estas entradas son dadas en su mayoría por el usuario. Entre ellas encontramos User Data que se refiere a la información con la que la persona se logea en la aplicación, otra información dada por el usuario es Service Information, que se refiere a la información que tiene un servicio para poder ser agregado, además podemos encontrar el Search String, que es la cadena de busqueda con la que se encuentran los diferentes servicios. Entre entradas y salidas de la base de datos al sistema podemos encontrar información de usuarios y sus perfiles, además de información de los servicios. Por otra parte tenemos las salidas directas del sistema las cuales son Profile Data, que se refiere a la información de la persona (Nombre, Apellido, Email, etc.), Services List, que es una lista con los servicios que se están buscando dado un Search String, y Por último Service Data, que se refiere a la información detallada de un servicio.
 
