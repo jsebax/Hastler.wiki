@@ -15,3 +15,5 @@
 - **Usabilidad**
 
 - **Disponibilidad**
+
+## [Escenarios](https://github.com/jsebax/Hastler/wiki/Escenarios)
