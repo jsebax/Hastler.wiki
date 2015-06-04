@@ -6,7 +6,7 @@
 
 **Diagrama de Entradas y Salidas del Sistema**
 
-![](https://lh4.googleusercontent.com/HjxH6ZqqIXpnk7ZWbFzgU09SZUF7z71pnclHnBkz-suhGbSRLvYUV0ZwcaMqJNoN_c2iMjKUPTL660Y=w912-h801)
+![](https://lh5.googleusercontent.com/sij6iZt3QyppkB6W4MqS6ZFrwtXFMQ8uOH66S0rWAz8--oCP0-ZCrBNuU6tXXVDfmxk_zjlgrEomwPc=w912-h801)
 
 ***Explicación***
 
@@ -19,7 +19,7 @@ Se tienen varias entradas que alimentan al sistema, estas entradas son dadas en 
 
 **Modelo de Componentes Lógicos**
 
-![](https://lh3.googleusercontent.com/_Q7X5BxmgpBYoLy00mZ4EHngr81k3nOr8CY9lBCGAF4GRASMv1toxKflYMQ7k5hfpTfW-9KZetMbfL4=w1886-h825)
+![](https://lh4.googleusercontent.com/y8N98u6dQr_tSVqHylzW4whC8hcOGET2rA4z0hBAoa-stclN2n0N5buf2MIg_CDtbVEOvK2s-2qJGao=w912-h801)
 
 ***Explicación***
 
@@ -74,7 +74,7 @@ Se tiene en la parte del servidorque la aplicación es arrancada en el paquete d
 
 **Diagrama de Secuencia General**
 
-![](https://lh5.googleusercontent.com/zT8NMsxVP4I8_5b3RtNwuR1_6MtdM0wg2ne56AKMo-ODivxKwECkA5WsPtBlwXDk9N0BobRapd1d9Ds=w1886-h825)
+![](https://lh5.googleusercontent.com/izT7wW_t88WS4p6aAn2URHGxI8T6Rygi3WQyt0IZB3xyxHKyottUVf0xLJUfsaPw6aUwL9kkCa17s40=w912-h801)
 
 ***Explicación***
 
@@ -85,7 +85,7 @@ Dentro de la app se pueden realizar diferentes acciones, entre ellas encontramos
 
 **Diagrama de Secuencia de Agregar Servicio**
 
-![](https://lh4.googleusercontent.com/Ci32nlMnL_IJiG4yQuA_MmKUS2zywQP7YnvjLJxH8wjKtttMZCIHJsSGPxLVNS2vWAxxnhaifviAd2A=w1886-h825)
+![](https://lh3.googleusercontent.com/zn74Dh46q9Ng78MiZlC8XpNKM5FtBjsp0nf73ECHbJu5BR2MwFyZenc-9MqyjtesPrCN_9AuQ4Ry7FE=w912-h801)
 
 ***Explicación***
 
