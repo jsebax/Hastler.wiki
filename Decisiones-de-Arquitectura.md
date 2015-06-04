@@ -30,6 +30,10 @@
 
  - Algunos de los frameworks que facilitan la vida pueden ser difíciles de manejar o requieren mucho tiempo para aprender a usar. Además de esto, se tiene un tiempo limitado para la entrega de resultados, lo que genera la necesidad de aprender herramientas que sean fáciles de usar y rápidas de aprender como lo son spring y mongoDB.
 
+##Decisiones de Mantenibilidad
+
+- Se decide utilizar la arquitectura por capas para que en caso de que exista algún error o la necesidad de algún cambio obligatorio, solo sea necesario cambiar el nivel en cuestión, sin afectar el correcto funcionamiento del resto del sistema.
+
 
 ## Bibliografía
 
@@ -41,3 +45,4 @@
 -	http://www.suratica.es/aplicaciones-moviles-nativas-vs-web-apps/
 -	https://geekytheory.com/es-el-momento-de-saltar-a-android-studio/
 -	http://www.carlosrobles.com/blog/2014/02/eclipse-o-android-studio/
+-       http://www.ecured.cu/index.php/Arquitectura_de_tres_niveles
