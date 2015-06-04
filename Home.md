@@ -7,7 +7,9 @@
 
 ###Definición Del Problema (Enunciado)
 
+La lenta, poca y mala difusión de los muchos servicios de asesorías o clases en campos del conocimiento como lo son en el área académica como también en el área musical.
 
+Hoy en día, las personas que se dedican a prestar servicios de clases particulares en todas las ramas del conocimiento desde matemáticas, español, ciencias, entre otros ademas de música y deporte, solo tienen como medio para difundir su información de contacto y conocimiento papeles pegados en los postes y muros de las calles, repartir tarjetas o paginas web poco reconocidas, lo que conlleva a una poca e ineficiente difusión de dicha información, disminuyendo la cantidad de opciones para las personas que buscan este tipo de clases y aumentando la dificultad e incluso disminuyendo el nivel de confianza de dichas personas.
 
 ###Patrón General
 
