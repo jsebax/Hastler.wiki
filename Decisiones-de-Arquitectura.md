@@ -30,7 +30,7 @@
 
 - Se opta por utilizar un doble login (propio y facebook) para la facilidad de que el usuario se conecte con redes sociales y agilizar el proceso de registro y el de login. 
 
--Se utiliza ionic como framework para el mvc.
+- Se utiliza ionic como framework para el mvc.
 
 ##Decisiones Disponibilidad
 
