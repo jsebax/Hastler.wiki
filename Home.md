@@ -21,16 +21,16 @@ Se utiliza un modelo por capas, dividida en dos partes, una de la app y otra del
 
 1. APP
 
-*Vista
-*Controladores
-*Conexión (middleware)
+* Vista
+* Controladores
+* Conexión (middleware)
 
 1. Server
 
-*Conexión (fachada)
-*Lógica de negocio
-*Modelo de Datos (Entidades)
-*Persistencia de datos
+* Conexión (fachada)
+* Lógica de negocio
+* Modelo de Datos (Entidades)
+* Persistencia de datos
 
 
 ###Tipo Aplicación 
