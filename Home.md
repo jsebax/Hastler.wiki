@@ -19,13 +19,13 @@ Hastler wiki!
 
 Se utiliza un modelo por capas, dividida en dos partes, una de la app y otra del server, donde se tienen capas de: 
 
-1. APP
+1.APP
 
 * Vista
 * Controladores
 * Conexión (middleware)
 
-2. Server
+2.Server
 
 * Conexión (fachada)
 * Lógica de negocio
