@@ -20,6 +20,8 @@
 
 - Dado la gran cantidad de búsquedas aproximadas que debemos de hacer en nuestra aplicación, además de la falta de necesidad en el tema de trazabilidad, se decidió que sería una mejor idea trabajar con una base de datos no sql como lo es mongo.
 
+- Se decide utilizar angular js para el desarrollo de la aplicación, y de esta manera obtener las ventajas de poder hacer uso de los modulos que proporciona.
+
 ##Decisiones Confidencialidad
 
  - Se opta por mostrar a todos los usuario pocos datos de las personas con las que interactuan, para así mantener al mínimo la cantidad de información que las personas conocen de los demás dentro de la aplicación
