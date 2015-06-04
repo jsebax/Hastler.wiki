@@ -6,7 +6,7 @@
 
 **Diagrama de Entradas y Salidas del Sistema**
 
-![](https://lh6.googleusercontent.com/vh9svo1fu2od4Sm08SfWylJRfgUsHFGHCooHPImCUvr6T8_NSDRaV4QygnQSKH8roVxuPPZVIX3Ls_E=w1886-h825)
+![](https://lh4.googleusercontent.com/HjxH6ZqqIXpnk7ZWbFzgU09SZUF7z71pnclHnBkz-suhGbSRLvYUV0ZwcaMqJNoN_c2iMjKUPTL660Y=w912-h801)
 
 ***Explicación***
 
