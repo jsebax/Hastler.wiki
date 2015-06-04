@@ -15,7 +15,7 @@ Hoy en día, las personas que se dedican a prestar servicios de clases particula
 
 **Diagrama**
 
-![](https://lh5.googleusercontent.com/FjjOrSmoXIFb3YWJEIRaIaMnGxrMtmJf7-xvYNJ-Bz6SIZqJt50wOYu080_TEpHfPP7hmEhY=w1886-h849)
+![](https://github.com/jsebax/Hastler/blob/master/diagramas/capas.jpg)
 
 
 ***Explicación***
@@ -40,7 +40,7 @@ Se utiliza un modelo por capas, dividida en dos partes, una de la app y otra del
 
 **Diagrama de Entradas y Salidas del Sistema**
 
-![](https://lh5.googleusercontent.com/sij6iZt3QyppkB6W4MqS6ZFrwtXFMQ8uOH66S0rWAz8--oCP0-ZCrBNuU6tXXVDfmxk_zjlgrEomwPc=w912-h801)
+![](https://github.com/jsebax/Hastler/blob/master/diagramas/VistaGeneral.jpg)
 
 ***Explicación***
 
