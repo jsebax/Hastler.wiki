@@ -19,11 +19,10 @@ Hastler wiki!
 
 Se utiliza un modelo por capas, dividida en dos partes, una de la app y otra del server, donde se tienen capas de: 
 
--APP
---lol
--Server
---nolol
---silol
+1. APP
+
+1. Server
+
 
 ###Tipo Aplicación 
 
