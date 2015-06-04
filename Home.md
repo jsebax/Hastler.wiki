@@ -33,7 +33,7 @@ Se utiliza un modelo por capas, dividida en dos partes, una de la app y otra del
 
 **Diagrama de Entradas y Salidas del Sistema**
 
-![](https://lh6.googleusercontent.com/vh9svo1fu2od4Sm08SfWylJRfgUsHFGHCooHPImCUvr6T8_NSDRaV4QygnQSKH8roVxuPPZVIX3Ls_E=w1886-h825)
+![](https://lh5.googleusercontent.com/sij6iZt3QyppkB6W4MqS6ZFrwtXFMQ8uOH66S0rWAz8--oCP0-ZCrBNuU6tXXVDfmxk_zjlgrEomwPc=w912-h801)
 
 ***Explicación***
 
