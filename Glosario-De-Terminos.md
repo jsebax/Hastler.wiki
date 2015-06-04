@@ -28,7 +28,12 @@ Es una amplia clase de sistemas de gestión de bases de datos que difieren del m
 **BSON**
 Es un formato de intercambio de datos usado principalmente para su almacenamiento y transferencia en la base de datos MongoDB. Es una representación binaria de estructuras de datos y mapas. 
 
+**REST**
+ Es un estilo de arquitectura para cualquier interfaz web simple que utiliza XML y HTTP
 
+**Middleware**
+Es un software que asiste a una aplicación para interactuar o comunicarse con otras aplicaciones, redes, hardware y/o sistemas operativos; Simplificando el trabajo de generar conexiones y sincronizaciones. De esta forma, se provee una solución que mejora la calidad de servicio, así como la seguridad, el envío de mensajes, y la actualización del directorio de servicio.
+ 
 
 
 
